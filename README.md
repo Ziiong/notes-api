@@ -28,11 +28,9 @@ REST API для управления заметками на Python с испо�
 ### 1. Клонирование репозитория
 
 ~~~powershell
-git clone https://github.com/USERNAME/notes-api.git
+git clone https://github.com/Ziiong/notes-api.git
 cd notes-api
 ~~~
-
-Замените `USERNAME` на имя владельца репозитория.
 
 ### 2. Установка зависимостей
 
